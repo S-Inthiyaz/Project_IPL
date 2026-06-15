@@ -1,0 +1,333 @@
+/* ===========================================
+GLOBAL
+=========================================== */
+
+body{
+    background:#f5f7fb;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* Main App */
+
+.main{
+    background:#f5f7fb;
+}
+
+/* ===========================================
+SIDEBAR
+=========================================== */
+
+section[data-testid="stSidebar"]{
+
+    background:linear-gradient(
+        180deg,
+        #071739,
+        #0f3460,
+        #16213e
+    );
+
+    color:white;
+}
+
+section[data-testid="stSidebar"] *{
+
+    color:white;
+}
+
+/* ===========================================
+HERO SECTION
+=========================================== */
+
+.hero{
+
+    background:linear-gradient(
+        135deg,
+        #ff512f,
+        #dd2476
+    );
+
+    padding:40px;
+
+    border-radius:20px;
+
+    color:white;
+
+    text-align:center;
+
+    box-shadow:0px 8px 25px rgba(0,0,0,.2);
+
+    margin-bottom:20px;
+}
+
+.hero h1{
+
+    font-size:48px;
+
+    font-weight:bold;
+
+    margin-bottom:10px;
+}
+
+.hero h3{
+
+    font-weight:400;
+
+    margin-bottom:15px;
+}
+
+.hero p{
+
+    font-size:18px;
+}
+
+/* ===========================================
+CARDS
+=========================================== */
+
+.card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    box-shadow:0px 5px 20px rgba(0,0,0,.10);
+
+    transition:.4s;
+
+    min-height:170px;
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0px 10px 30px rgba(0,0,0,.25);
+}
+
+.card h2{
+
+    color:#0f3460;
+}
+
+.card p{
+
+    color:#555;
+}
+
+/* ===========================================
+KPI CARDS
+=========================================== */
+
+.kpi{
+
+    background:linear-gradient(
+        135deg,
+        #1f4068,
+        #16213e
+    );
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    box-shadow:0px 8px 20px rgba(0,0,0,.25);
+
+    transition:.3s;
+}
+
+.kpi:hover{
+
+    transform:scale(1.05);
+}
+
+.kpi h1{
+
+    font-size:42px;
+
+    margin:0;
+}
+
+.kpi h4{
+
+    margin-top:8px;
+
+    font-weight:400;
+}
+
+/* ===========================================
+METRICS
+=========================================== */
+
+[data-testid="metric-container"]{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:15px;
+
+    box-shadow:0px 4px 15px rgba(0,0,0,.12);
+}
+
+/* ===========================================
+BUTTONS
+=========================================== */
+
+.stButton>button{
+
+    width:100%;
+
+    background:linear-gradient(
+        90deg,
+        #ff512f,
+        #dd2476
+    );
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:12px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.stButton>button:hover{
+
+    transform:scale(1.03);
+
+    background:#16213e;
+}
+
+/* ===========================================
+DATAFRAME
+=========================================== */
+
+[data-testid="stDataFrame"]{
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,.10);
+}
+
+/* ===========================================
+PLOTLY
+=========================================== */
+
+.js-plotly-plot{
+
+    border-radius:15px;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,.10);
+
+    background:white;
+
+    padding:10px;
+}
+
+/* ===========================================
+HEADINGS
+=========================================== */
+
+h1{
+
+    color:#071739;
+
+    font-weight:bold;
+}
+
+h2{
+
+    color:#0f3460;
+}
+
+h3{
+
+    color:#1f4068;
+}
+
+/* ===========================================
+SUCCESS BOX
+=========================================== */
+
+.stAlert{
+
+    border-radius:12px;
+}
+
+/* ===========================================
+FOOTER
+=========================================== */
+
+.footer{
+
+    text-align:center;
+
+    padding:20px;
+
+    color:gray;
+
+    font-size:14px;
+}
+
+/* ===========================================
+SCROLL BAR
+=========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#dd2476;
+
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eeeeee;
+}
+
+/* ===========================================
+ANIMATION
+=========================================== */
+
+.card{
+
+    animation:fadeUp .7s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0px);
+    }
+
+}
